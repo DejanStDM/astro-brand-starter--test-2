@@ -1,6 +1,7 @@
 # Astro Brand Starter
 
-This is a template project for creating brand websites with Astro and Builder.io integration.
+This is a template project for creating brand websites with Astro and Builder.io integration. 
+This starter includes AGENTS.md files for development guidelines and project conventions.
 
 
 
